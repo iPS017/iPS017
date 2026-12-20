@@ -72,8 +72,10 @@ def principal():
     if not jeton:
         print("jeton absent : pourcentages gardés")
         return
-    projets, langages = parts(jeton)
     ancien = json.loads(FICHIER.read_text()) if FICHIER.exists() else {}
+    projets, langages = parts(jeton)
+    if projets * 2 < ancien.get("projets", 0):
+        sys.exit(f"{projets} projets lisibles contre {ancien['projets']} la dernière fois : pourcentages gardés, le jeton doit avoir accès à tous les dépôts")
     if ancien.get("projets") == projets and ancien.get("langages") == langages:
         print(f"{projets} projets, rien de changé")
         return

@@ -32,6 +32,7 @@ jobs:
           python3 outils/fabriquer.py langages
 
       - name: Envoi si quelque chose a changé
+        if: ${{ !cancelled() }}
         run: |
           git add -A
           git diff --cached --quiet && exit 0
