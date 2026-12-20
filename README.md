@@ -74,11 +74,3 @@ Déjà livrés : le site de [Solema](https://solemaevent.com), une agence de dé
 | Modèles d'IA | Claude, GPT, Gemini, GLM, Kimi |
 
 </details>
-
-### Mes contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iPS017/iPS017/output/serpent-sombre.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iPS017/iPS017/output/serpent.svg">
-  <img src="https://raw.githubusercontent.com/iPS017/iPS017/output/serpent.svg" width="100%" alt="Un serpent qui mange mes contributions de l'année">
-</picture>
