@@ -18,7 +18,7 @@ PHRASES = [
     "Vibe codeur & créatif",
     "Front-end & UI/UX",
     "Rust, TypeScript et Tauri",
-    "J'héberge mes projets moi-même",
+    "Tous mes projets auto-hébergés",
 ]
 
 LOGOS = [
