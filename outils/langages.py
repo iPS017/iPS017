@@ -75,7 +75,13 @@ def principal():
     ancien = json.loads(FICHIER.read_text()) if FICHIER.exists() else {}
     projets, langages = parts(jeton)
     if projets * 2 < ancien.get("projets", 0):
-        sys.exit(f"{projets} projets lisibles contre {ancien['projets']} la dernière fois : pourcentages gardés, le jeton doit avoir accès à tous les dépôts")
+        if jeton.startswith("github_pat_"):
+            conseil = "jeton à grain fin : choisir All repositories dans Repository access"
+        elif jeton.startswith("ghp_"):
+            conseil = "jeton classique : cocher la portée repo"
+        else:
+            conseil = "jeton d'un type inconnu"
+        sys.exit(f"{projets} projets lisibles contre {ancien['projets']} la dernière fois : pourcentages gardés ({conseil})")
     if ancien.get("projets") == projets and ancien.get("langages") == langages:
         print(f"{projets} projets, rien de changé")
         return
