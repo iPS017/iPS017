@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "projets": 15,
   "langages": [
     {
       "nom": "TypeScript",
-      "part": 28.2,
+      "part": 28.3,
       "couleur": "#3178c6"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "nom": "Shell, SQL",
-      "part": 1.0,
+      "part": 0.9,
       "couleur": "#89e051"
     },
     {
