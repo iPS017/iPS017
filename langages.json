@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "projets": 15,
   "langages": [
     {
-      "nom": "TypeScript",
-      "part": 28.7,
-      "couleur": "#3178c6"
-    },
-    {
       "nom": "HTML",
-      "part": 21.8,
+      "part": 31.6,
       "couleur": "#e34c26"
     },
     {
+      "nom": "TypeScript",
+      "part": 23.9,
+      "couleur": "#3178c6"
+    },
+    {
       "nom": "Rust",
-      "part": 18.2,
+      "part": 15.5,
       "couleur": "#dea584"
     },
     {
       "nom": "Python",
-      "part": 15.6,
+      "part": 14.5,
       "couleur": "#3572a5"
     },
     {
       "nom": "JavaScript",
-      "part": 6.4,
+      "part": 6.2,
       "couleur": "#f1e05a"
     },
     {
       "nom": "Vue",
-      "part": 4.1,
+      "part": 3.8,
       "couleur": "#41b883"
     },
     {
       "nom": "CSS",
-      "part": 2.7,
+      "part": 2.4,
       "couleur": "#663399"
     },
     {
       "nom": "Go",
-      "part": 1.0,
+      "part": 0.9,
       "couleur": "#00add8"
     },
     {
       "nom": "Shell, SQL",
-      "part": 0.9,
+      "part": 0.8,
       "couleur": "#89e051"
     },
     {
       "nom": "Autres",
-      "part": 0.6,
+      "part": 0.4,
       "couleur": "#5a5a5a"
     }
   ]
