@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "projets": 15,
   "langages": [
     {
       "nom": "HTML",
-      "part": 31.6,
+      "part": 31.5,
       "couleur": "#e34c26"
     },
     {
@@ -14,7 +14,7 @@
     },
     {
       "nom": "Rust",
-      "part": 15.5,
+      "part": 15.6,
       "couleur": "#dea584"
     },
     {
