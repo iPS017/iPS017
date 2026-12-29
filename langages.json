@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "projets": 15,
   "langages": [
     {
       "nom": "HTML",
-      "part": 31.5,
+      "part": 31.3,
       "couleur": "#e34c26"
     },
     {
       "nom": "TypeScript",
-      "part": 23.9,
+      "part": 23.8,
       "couleur": "#3178c6"
     },
     {
@@ -24,7 +24,7 @@
     },
     {
       "nom": "JavaScript",
-      "part": 6.2,
+      "part": 6.4,
       "couleur": "#f1e05a"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "nom": "Shell, SQL",
-      "part": 0.8,
+      "part": 0.9,
       "couleur": "#89e051"
     },
     {
